@@ -12,6 +12,8 @@ I combine long-term enterprise UI experience with digital accessibility, quality
 - API integration, data validation and error handling
 - Internationalization and locale-aware interfaces
 - AI-assisted development, code review, refactoring and test automation
+- LLM-powered features: prompt engineering and LLM API integration
+- Quality of AI-based interfaces: testing, accessibility and localization
 
 ## Technologies
 
