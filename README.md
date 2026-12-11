@@ -25,7 +25,7 @@ I combine long-term enterprise UI experience with digital accessibility, quality
 ## Selected work (public)
 https://github.com/upstroke/NuxtWatch
 
-- **[TMDB Nuxt.js Frontend](https://github.com/upstroke/NuxtWatch)** — NuxtWatch is a Nuxt app for finding movies and TV shows by plain-language description, where the LLM proposes search criteria - **[TMDB Next.js Frontend](https://github.com/upstroke/tmdb-nextjs-frontend)** — A Next.js application for browsing movies and TV shows, with typed TMDB integration and runtime data validation using Zod.
+- **[TMDB Next.js Frontend](https://github.com/upstroke/tmdb-nextjs-frontend)** — A Next.js application for browsing movies and TV shows, with typed TMDB integration and runtime data validation using Zod.
 - **[TMDB SvelteKit Frontend](https://github.com/upstroke/tmdb-sveltekit-frontend)** — A movie and TV discovery application built with SvelteKit and the TMDB API, including unit, integration, E2E and accessibility-focused testing.
 - **[TMDB Stencil Frontend](https://github.com/upstroke/tmdb-stencil-frontend)** — A Stencil.js-based implementation exploring reusable Web Components for a media discovery interface.
 
